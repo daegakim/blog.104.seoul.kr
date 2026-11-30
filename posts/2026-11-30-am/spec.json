@@ -1,0 +1,101 @@
+{
+ "slug": "clinical-trial-vs-self-pay",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "줄기세포 기초 · 임상시험",
+  "lines": [
+   "[[임상시험 참여와]]",
+   "{{자유진료 차이}}"
+  ],
+  "sub": "등록 사이트 보는 법까지",
+  "badges": [
+   {
+    "value": "1–4상",
+    "label": "임상시험 단계"
+   },
+   {
+    "value": "5칸",
+    "label": "연구 기록 보는 순서"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: 국제줄기세포학회 ISSCR 환자 안내서, 2024년 2월판)",
+ "footer": "출처: ISSCR 환자 안내서(2024), 미국 FDA·ClinicalTrials.gov 안내, 일본 후생노동성 자료(2026)\n이 그림은 공개된 기관 자료를 쉽게 정리한 일반 정보입니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "줄기세포 임상시험 참여",
+   "임상시험 자유진료 차이",
+   "ClinicalTrials.gov 보는 법",
+   "FTH"
+  ],
+  "title": "줄기세포 임상시험 참여와 자유진료 차이",
+  "description": "임상시험과 자유진료의 차이, 임상시험 단계, 등록 사이트 기록 읽는 법.",
+  "alt_cover": "줄기세포 임상시험 참여와 자유진료 차이 대표 그림: 연구 기록 서류철과 의사, 임상시험 등록 사이트 보는 법을 정리한 일러스트",
+  "alt_info": "임상시험 참여와 자유진료 차이 그림: 목적, 비용, 참여 조건, 위약 배정 여부를 두 칸으로 비교한 일러스트"
+ },
+ "file_ko": "임상시험차이",
+ "info_title": {
+  "lines": [
+   "[[임상시험과 자유진료]]",
+   "{{무엇이 다를까}}"
+  ]
+ },
+ "summary": "목적과 비용 구조가 달라요",
+ "sections": [
+  {
+   "type": "list",
+   "title": "임상시험 참여",
+   "color": "mint",
+   "character": "doctor",
+   "items": [
+    {
+     "head": "목적",
+     "text": "새 치료의 안전성과 효과 확인"
+    },
+    {
+     "head": "비용",
+     "text": "시험 약·검사 비용을 연구 쪽이 부담하기도 해요"
+    },
+    {
+     "head": "배정",
+     "text": "위약 그룹에 배정될 수 있어요"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "자유진료",
+   "color": "peach",
+   "character": "patient",
+   "items": [
+    {
+     "head": "목적",
+     "text": "환자가 고른 진료를 받아요"
+    },
+    {
+     "head": "비용",
+     "text": "환자가 부담해요"
+    },
+    {
+     "head": "배정",
+     "text": "배정이 없어요"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "ISSCR 안내",
+   "color": "sky",
+   "character": "folder",
+   "text": "임상시험에 참여하면서 돈을 내는 것은 관례가 아니에요"
+  }
+ ]
+}

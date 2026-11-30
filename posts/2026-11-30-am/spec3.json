@@ -1,0 +1,89 @@
+{
+ "slug": "clinical-trial-vs-self-pay",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "줄기세포 기초 · 임상시험",
+  "lines": [
+   "[[임상시험 참여와]]",
+   "{{자유진료 차이}}"
+  ],
+  "sub": "등록 사이트 보는 법까지",
+  "badges": [
+   {
+    "value": "1–4상",
+    "label": "임상시험 단계"
+   },
+   {
+    "value": "5칸",
+    "label": "연구 기록 보는 순서"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: ClinicalTrials.gov, How to Read a Study Record)",
+ "footer": "출처: ISSCR 환자 안내서(2024), 미국 FDA·ClinicalTrials.gov 안내, 일본 후생노동성 자료(2026)\n이 그림은 공개된 기관 자료를 쉽게 정리한 일반 정보입니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "줄기세포 임상시험 참여",
+   "임상시험 자유진료 차이",
+   "ClinicalTrials.gov 보는 법",
+   "FTH"
+  ],
+  "title": "줄기세포 임상시험 참여와 자유진료 차이",
+  "description": "임상시험과 자유진료의 차이, 임상시험 단계, 등록 사이트 기록 읽는 법.",
+  "alt_cover": "줄기세포 임상시험 참여와 자유진료 차이 대표 그림: 연구 기록 서류철과 의사, 임상시험 등록 사이트 보는 법을 정리한 일러스트",
+  "alt_info": "ClinicalTrials.gov 연구 기록 보는 순서 그림: 모집 상태 색, NCT 번호, 마지막 갱신일, 참여 기준, 연락처의 다섯 칸"
+ },
+ "file_ko": "기록보는법",
+ "info_title": {
+  "lines": [
+   "[[연구 기록]]",
+   "{{보는 순서}}"
+  ]
+ },
+ "summary": "맨 위부터 차례로 읽어요",
+ "sections": [
+  {
+   "type": "list",
+   "title": "다섯 칸 확인",
+   "color": "sky",
+   "character": "folder",
+   "items": [
+    {
+     "head": "모집 상태",
+     "text": "초록 = 모집 중·곧 모집, 빨강 = 모집 안 함, 갈색 = 알 수 없음"
+    },
+    {
+     "head": "NCT 번호",
+     "text": "등록 때 붙는 고유 번호"
+    },
+    {
+     "head": "마지막 갱신일",
+     "text": "오래되었으면 내용이 바뀌었을 수 있어요"
+    },
+    {
+     "head": "참여 기준",
+     "text": "나이·성별 같은 조건"
+    },
+    {
+     "head": "연락처",
+     "text": "모집 예정·모집 중인 연구에만 나와요"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "찾는 요령",
+   "color": "lilac",
+   "character": "patient",
+   "text": "영어 사이트예요. 진단서의 영문 병명으로 찾아보세요"
+  }
+ ]
+}
