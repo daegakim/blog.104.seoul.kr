@@ -1,0 +1,101 @@
+{
+ "slug": "ips-cell-basics",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "줄기세포 기초 · iPS 세포",
+  "lines": [
+   "[[iPS 세포란]]",
+   "{{무엇일까요}}"
+  ],
+  "sub": "일본 연구 단계까지 한눈에",
+  "badges": [
+   {
+    "value": "2007년",
+    "label": "사람 iPS 세포"
+   },
+   {
+    "value": "2개",
+    "label": "2026년 조건부 승인"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: 교토대학 iPS 세포 연구소 CiRA 안내)",
+ "footer": "출처: 교토대학 CiRA 안내, 일본 PMDA 심사 보고서(2026년 2월)\n이 그림은 공개된 기관 자료를 쉽게 정리한 일반 정보입니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "iPS 세포란",
+   "유도만능줄기세포",
+   "일본 iPS 세포 연구",
+   "FTH"
+  ],
+  "title": "iPS 세포란 무엇이고 일본 연구는 어디까지 왔나",
+  "description": "iPS 세포의 뜻, 배아줄기세포와 차이, 일본 연구 단계와 승인 제품.",
+  "alt_cover": "iPS 세포란 무엇인가 대표 그림: 다 자란 세포를 되돌려 여러 세포로 자랄 수 있게 만든 iPS 세포와 일본 연구 단계를 정리한 일러스트",
+  "alt_info": "iPS 세포와 배아줄기세포 비교 그림: 출발 세포, 만드는 방법, 윤리 문제, 본인 세포로 만들 수 있는지를 두 칸으로 나눈 일러스트"
+ },
+ "file_ko": "iPS세포",
+ "info_title": {
+  "lines": [
+   "[[iPS 세포와]]",
+   "{{배아줄기세포}}"
+  ]
+ },
+ "summary": "출발하는 세포가 달라요",
+ "sections": [
+  {
+   "type": "list",
+   "title": "배아줄기세포",
+   "color": "peach",
+   "character": "folder",
+   "items": [
+    {
+     "head": "출발 세포",
+     "text": "수정 뒤 6–7일 된 배아"
+    },
+    {
+     "head": "윤리",
+     "text": "배아를 없애 논의가 많아요"
+    },
+    {
+     "head": "본인 세포",
+     "text": "만들기 어려워요"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "iPS 세포",
+   "color": "mint",
+   "character": "doctor",
+   "items": [
+    {
+     "head": "출발 세포",
+     "text": "피부·혈액 같은 다 자란 세포"
+    },
+    {
+     "head": "윤리",
+     "text": "배아를 쓰지 않아요"
+    },
+    {
+     "head": "본인 세포",
+     "text": "만들 수 있어요"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "공통점",
+   "color": "sky",
+   "character": "patient",
+   "text": "둘 다 거의 모든 세포로 자랄 수 있어요"
+  }
+ ]
+}

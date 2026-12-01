@@ -1,0 +1,88 @@
+{
+ "slug": "ips-cell-basics",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "줄기세포 기초 · iPS 세포",
+  "lines": [
+   "[[iPS 세포란]]",
+   "{{무엇일까요}}"
+  ],
+  "sub": "일본 연구 단계까지 한눈에",
+  "badges": [
+   {
+    "value": "2007년",
+    "label": "사람 iPS 세포"
+   },
+   {
+    "value": "2개",
+    "label": "2026년 조건부 승인"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: 교토대학 CiRA 안내, PMDA 심사 보고서)",
+ "footer": "출처: 교토대학 CiRA 안내, 일본 PMDA 심사 보고서(2026년 2월)\n이 그림은 공개된 기관 자료를 쉽게 정리한 일반 정보입니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "iPS 세포란",
+   "유도만능줄기세포",
+   "일본 iPS 세포 연구",
+   "FTH"
+  ],
+  "title": "iPS 세포란 무엇이고 일본 연구는 어디까지 왔나",
+  "description": "iPS 세포의 뜻, 배아줄기세포와 차이, 일본 연구 단계와 승인 제품.",
+  "alt_cover": "iPS 세포란 무엇인가 대표 그림: 다 자란 세포를 되돌려 여러 세포로 자랄 수 있게 만든 iPS 세포와 일본 연구 단계를 정리한 일러스트",
+  "alt_info": "iPS 세포 연구의 안전 장치 그림: 남은 미분화 세포의 종양 위험, c-Myc 대신 L-Myc 사용, 유전자에 끼어들지 않는 방법, 미분화 세포 섞임 비율 관리"
+ },
+ "file_ko": "iPS과제",
+ "info_title": {
+  "lines": [
+   "[[iPS 세포 연구의]]",
+   "{{안전 장치}}"
+  ]
+ },
+ "summary": "종양 위험을 줄이는 노력",
+ "sections": [
+  {
+   "type": "note",
+   "title": "살피는 위험",
+   "color": "peach",
+   "character": "shield",
+   "text": "다 자라지 않고 남은 세포가 종양을 만들 수 있어요"
+  },
+  {
+   "type": "list",
+   "title": "줄이는 방법",
+   "color": "mint",
+   "character": "doctor",
+   "items": [
+    {
+     "head": "유전자 바꾸기",
+     "text": "c-Myc 대신 L-Myc 사용"
+    },
+    {
+     "head": "만드는 방법",
+     "text": "세포 유전자에 끼어들지 않는 방법 개발"
+    },
+    {
+     "head": "제품 관리",
+     "text": "남은 iPS 세포 섞임 비율을 정해 관리"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "승인 뒤에도",
+   "color": "sky",
+   "character": "folder",
+   "text": "7년 동안 효과와 안전성을 계속 확인해요"
+  }
+ ]
+}
