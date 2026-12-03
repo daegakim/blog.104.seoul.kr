@@ -1,0 +1,86 @@
+{
+ "slug": "cord-blood",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "줄기세포 기초 · 제대혈",
+  "lines": [
+   "[[제대혈 줄기세포]]",
+   "{{공공 은행과 쓰임}}"
+  ],
+  "sub": "탯줄 혈액에서 얻는 세포",
+  "badges": [
+   {
+    "value": "3만 5천 건+",
+    "label": "전 세계 제대혈 이식"
+   },
+   {
+    "value": "27가지",
+    "label": "공공 은행 공급 질환"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: BMC Medical Ethics 2022, NMDP, NHSBT, JMDP 2023)",
+ "footer": "출처: Murata 외 BMC Medical Ethics 2022, NMDP 공공 제대혈 안내, NHS Blood and Transplant, 일본골수은행 2023\n이 그림은 공개된 기관 자료를 쉽게 정리한 일반 정보입니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "제대혈 줄기세포",
+   "공공 제대혈 은행",
+   "제대혈 기증",
+   "FTH"
+  ],
+  "title": "제대혈 줄기세포란? 공공 제대혈 은행과 쓰임 정리",
+  "description": "제대혈 줄기세포의 뜻, 공공 은행과 가족 보관 차이, 일본 공공 제대혈 은행, 연구 분야.",
+  "alt_cover": "제대혈 줄기세포 대표 그림: 탯줄 혈액을 담은 보관 용기와 기록 폴더를 든 의료진 캐릭터 일러스트",
+  "alt_info": "제대혈 줄기세포 한눈에 보기 그림: 탯줄과 태반에 남은 혈액, 조혈모세포와 중간엽줄기세포, 혈액 질환 이식과 재생의료 연구라는 쓰임을 정리"
+ },
+ "file_ko": "제대혈-줄기세포",
+ "info_title": {
+  "lines": [
+   "[[제대혈 줄기세포]]",
+   "{{한눈에 보기}}"
+  ]
+ },
+ "summary": "출산 뒤 탯줄과 태반에 남은 혈액",
+ "sections": [
+  {
+   "type": "list",
+   "title": "들어 있는 세포",
+   "color": "mint",
+   "character": "doctor",
+   "items": [
+    {
+     "head": "조혈모세포",
+     "text": "피를 만드는 세포"
+    },
+    {
+     "head": "중간엽줄기세포",
+     "text": "재생의료 연구 원료"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "쓰임",
+   "color": "sky",
+   "character": "patient",
+   "items": [
+    {
+     "head": "혈액 질환 이식",
+     "text": "백혈병 등 27가지 질환에 공급"
+    },
+    {
+     "head": "연구",
+     "text": "신경계 질환·1형 당뇨 임상시험"
+    }
+   ]
+  }
+ ]
+}
