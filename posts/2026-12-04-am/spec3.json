@@ -1,0 +1,84 @@
+{
+ "slug": "paper-reading",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "줄기세포 기초 · 연구 읽기",
+  "lines": [
+   "[[줄기세포 논문]]",
+   "{{읽는 법}}"
+  ],
+  "sub": "무작위 대조 시험과 메타분석",
+  "badges": [
+   {
+    "value": "25개 연구",
+    "label": "코크란 무릎 관절염 고찰"
+   },
+   {
+    "value": "1,341명",
+    "label": "포함 참여자"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: Cochrane 2025, Cochrane Handbook, NCATS)",
+ "footer": "출처: Cochrane CD013342(2025), Cochrane Handbook 10장, NCATS 용어집, Penn 연구 용어집\n이 그림은 공개된 자료를 쉽게 정리한 일반 정보입니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "줄기세포 연구 논문",
+   "무작위 대조 시험",
+   "메타분석",
+   "FTH"
+  ],
+  "title": "줄기세포 연구 논문 읽는 법: 무작위 대조 시험과 메타분석",
+  "description": "줄기세포 연구 종류, 무작위 대조 시험, 체계적 문헌고찰과 메타분석, 코크란 무릎 골관절염 고찰 읽는 법.",
+  "alt_cover": "줄기세포 연구 논문 읽는 법 대표 그림: 논문 서류와 돋보기, 무작위 대조 시험과 메타분석 표시를 든 연구자 캐릭터 일러스트",
+  "alt_info": "체계적 문헌고찰과 메타분석 차이 그림: 질문 정하기, 연구 모두 찾기, 품질 평가, 비슷한 연구끼리 결과를 통계로 합치는 메타분석 순서"
+ },
+ "file_ko": "줄기세포-논문-읽는-법",
+ "info_title": {
+  "lines": [
+   "[[문헌고찰과]]",
+   "{{메타분석}}"
+  ]
+ },
+ "summary": "모아서 평가하고, 비슷하면 합쳐요",
+ "sections": [
+  {
+   "type": "steps",
+   "title": "체계적 문헌고찰 순서",
+   "color": "lilac",
+   "items": [
+    {
+     "title": "질문 정하기",
+     "sub": "무엇을 알고 싶은가"
+    },
+    {
+     "title": "연구 모두 찾기",
+     "sub": "정해진 방법으로"
+    },
+    {
+     "title": "품질 평가",
+     "sub": "치우침 확인"
+    },
+    {
+     "title": "메타분석",
+     "sub": "비슷한 연구만 합산"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "코크란 안내서",
+   "color": "mint",
+   "character": "folder",
+   "text": "메타분석은 두 개 이상 연구 결과를 통계로 합친 것. 문헌고찰에 꼭 들어가지는 않아요"
+  }
+ ]
+}

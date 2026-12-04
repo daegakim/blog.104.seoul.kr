@@ -1,0 +1,114 @@
+{
+ "slug": "paper-reading",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "줄기세포 기초 · 연구 읽기",
+  "lines": [
+   "[[줄기세포 논문]]",
+   "{{읽는 법}}"
+  ],
+  "sub": "무작위 대조 시험과 메타분석",
+  "badges": [
+   {
+    "value": "25개 연구",
+    "label": "코크란 무릎 관절염 고찰"
+   },
+   {
+    "value": "1,341명",
+    "label": "포함 참여자"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: Cochrane 2025, Cochrane Handbook, NCATS)",
+ "footer": "출처: Cochrane CD013342(2025), Cochrane Handbook 10장, NCATS 용어집, Penn 연구 용어집\n이 그림은 공개된 자료를 쉽게 정리한 일반 정보입니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "줄기세포 연구 논문",
+   "무작위 대조 시험",
+   "메타분석",
+   "FTH"
+  ],
+  "title": "줄기세포 연구 논문 읽는 법: 무작위 대조 시험과 메타분석",
+  "description": "줄기세포 연구 종류, 무작위 대조 시험, 체계적 문헌고찰과 메타분석, 코크란 무릎 골관절염 고찰 읽는 법.",
+  "alt_cover": "줄기세포 연구 논문 읽는 법 대표 그림: 논문 서류와 돋보기, 무작위 대조 시험과 메타분석 표시를 든 연구자 캐릭터 일러스트",
+  "alt_info": "무릎 골관절염 줄기세포 주사 코크란 문헌고찰 그림: 25개 연구 1,341명, 위약 비교 8개 연구 459명, 6개월 통증 점수 3.3점 대 4.5점, 기능 점수 32.1점 대 46.3점, 근거 확실성 낮음"
+ },
+ "file_ko": "줄기세포-논문-읽는-법",
+ "info_title": {
+  "lines": [
+   "[[무릎 골관절염]]",
+   "{{코크란 고찰 읽기}}"
+  ]
+ },
+ "summary": "2025년 4월 발표 · 위약 비교 6개월 결과",
+ "sections": [
+  {
+   "type": "stats",
+   "title": "포함 연구",
+   "color": "pink",
+   "items": [
+    {
+     "value": "25개",
+     "label": "연구"
+    },
+    {
+     "value": "1,341명",
+     "label": "참여자"
+    },
+    {
+     "value": "8개·459명",
+     "label": "위약 비교"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "6개월 통증 점수 (0–10, 낮을수록 좋음)",
+   "color": "sky",
+   "items": [
+    {
+     "label": "줄기세포 주사",
+     "value": 3.3,
+     "display": "3.3점"
+    },
+    {
+     "label": "위약",
+     "value": 4.5,
+     "display": "4.5점"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "6개월 기능 점수 (0–100, 낮을수록 좋음)",
+   "color": "mint",
+   "items": [
+    {
+     "label": "줄기세포 주사",
+     "value": 32.1,
+     "display": "32.1점"
+    },
+    {
+     "label": "위약",
+     "value": 46.3,
+     "display": "46.3점"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "근거 확실성",
+   "color": "lemon",
+   "character": "doctor",
+   "text": "통증과 기능을 조금 개선할 수 있다고 보고 · 확실성은 낮음"
+  }
+ ]
+}
