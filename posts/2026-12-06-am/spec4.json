@@ -1,0 +1,89 @@
+{
+ "slug": "reexam",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "일본 제도 · 재생의료 제품",
+  "lines": [
+   "[[재생의료 제품]]",
+   "{{재심사와 환자 등록}}"
+  ],
+  "sub": "승인 뒤에도 실제 진료 기록으로 다시 확인해요",
+  "badges": [
+   {
+    "value": "4–10년",
+    "label": "재심사 기간"
+   },
+   {
+    "value": "전원",
+    "label": "사용 환자 등록"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: 후생노동성 통지·PMDA 공개 자료)",
+ "footer": "출처: 후생노동성 재심사 취급 통지(2022.3.28), PMDA 재심사 제도 자료(2021.12), 일본재생의료학회 REAP 안내(2023.10.5), Regenerative Therapy(2025.4)\n이 그림은 공개된 자료를 쉽게 정리한 일반 정보입니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "일본 재생의료 제품 재심사",
+   "전 환자 조사",
+   "NRMD",
+   "FTH"
+  ],
+  "title": "일본 재생의료 제품 재심사란? 전 환자 조사와 등록 제도",
+  "description": "일본 재생의료 제품의 재심사 기간, 사용 환자 전원 조사, 학회 등록 시스템 NRMD·REAP 정리.",
+  "alt_cover": "일본 재생의료 제품 재심사 대표 그림: 승인 서류 폴더와 환자 등록 기록을 살펴보는 의사 캐릭터 일러스트",
+  "alt_info": "일본 재생의료 학회 등록 시스템 그림"
+ },
+ "file_ko": "재생의료-제품-재심사-4",
+ "info_title": {
+  "lines": [
+   "[[학회 등록]]",
+   "{{NRMD와 REAP}}"
+  ]
+ },
+ "summary": "진료 기록을 모아 근거를 쌓아요",
+ "sections": [
+  {
+   "type": "list",
+   "title": "일본재생의료학회",
+   "color": "lemon",
+   "character": "folder",
+   "items": [
+    {
+     "head": "NRMD",
+     "text": "후생노동성·AMED 요청으로 구축"
+    },
+    {
+     "head": "REAP",
+     "text": "2023년 10월 자유진료 기록용"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "무릎 PRP 실제 진료 자료(2025)",
+   "color": "mint",
+   "character": "patient",
+   "lead": "무릎 통증 점수 평균이 낮아졌어요",
+   "items": [
+    {
+     "value": "2,068명",
+     "label": "등록 환자",
+     "note": "한 병원"
+    },
+    {
+     "value": "53.5→35.8",
+     "label": "통증 점수(VAS)",
+     "note": "무릎 기준, 6개월 뒤"
+    }
+   ]
+  }
+ ]
+}
