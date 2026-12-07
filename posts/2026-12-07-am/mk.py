@@ -9,7 +9,7 @@ base={"slug":"meds","site":"104.seoul.kr",
 specs=[]
 s1=copy.deepcopy(base); s1["info_title"]={"lines":["[[복용약을]]","{{알려야 하는 이유}}"]}; s1["summary"]="세포 채취와 치료를 안전하게 하려고요"
 s1["meta"]["alt_info"]="복용약을 알려야 하는 이유 그림: 골수를 억제하는 약은 줄기세포 수에 영향을 줄 수 있어 의료진 지시로 잠시 쉴 수 있음, 출혈에 영향을 주는 약은 채취 시술에 영향, GLP-1 약은 시술 전 식사 지시가 따로 있음"
-s1["sections"]=[{"type":"list","title":"MSK 골수 채취 안내","color":"sky","character":"doctor","items":[{"head":"골수 억제 약","text":"의료진 지시로 잠시 쉴 수 있어요"},{"head":"출혈 관련 약","text":"채취 중·후 출혈에 영향을 줘요"},{"head":"GLP-1 체중 감량 약","text":"시술 전 식사 지시가 따로 있어요"}]},{"type":"note","title":"모두 알리기","color":"mint","character":"folder","text":"처방약·일반약·패치·크림까지 빠짐없이 알려요"}]
+s1["sections"]=[{"type":"list","title":"MSK 골수 채취 안내","color":"sky","character":"doctor","items":[{"head":"골수 억제 약","text":"의료진 지시로 잠시 쉴 수 있어요"},{"head":"출혈 관련 약","text":"채취 중·후 출혈에 영향을 줘요"},{"head":"GLP-1 계열 약","text":"시술 전 식사 지시가 따로 있어요"}]},{"type":"note","title":"모두 알리기","color":"mint","character":"folder","text":"처방약·일반약·패치·크림까지 빠짐없이 알려요"}]
 s2=copy.deepcopy(base); s2["file_ko"]+="-2"; s2["info_title"]={"lines":["[[출혈에 영향을 주는]]","{{약과 건강식품}}"]}; s2["summary"]="실제 중단 시기는 담당 의료진이 정해요"
 s2["meta"]["alt_info"]="출혈에 영향을 주는 약과 건강식품 그림: 아스피린은 의료진 지시 없이 끊지 않음(조정 시 7일 전), 소염진통제 48시간 전, 비타민 E와 어유 7일 전, 항응고제는 의료진 지시, 중단 여부와 시기는 의료진이 정함"
 s2["sections"]=[{"type":"stats","title":"MSK 수술 전 일반 안내","color":"peach","character":"calendar","lead":"중단 여부와 시기는 의료진 지시를 따라요","items":[{"value":"의료진 지시","label":"아스피린","note":"스스로 끊지 않기 · 조정 시 7일 전"},{"value":"48시간 전","label":"소염진통제","note":"이부프로펜·나프록센"},{"value":"7일 전","label":"비타민 E·어유","note":"이 성분이 든 보충제 포함"}]},{"type":"note","title":"항응고제","color":"lilac","character":"shield","text":"복용 사실을 알리고, 스스로 끊지 말고 의료진 지시를 따라요"}]
