@@ -1,0 +1,82 @@
+{
+ "slug": "expanded-access",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "해외 제도 · 미국 FDA",
+  "lines": [
+   "[[FDA 확대 접근]]",
+   "{{동정적 사용이란?}}"
+  ],
+  "sub": "임상시험 밖에서 시험 단계 제품을 쓰는 예외 경로",
+  "badges": [
+   {
+    "value": "30일",
+    "label": "비응급 개별 신청 대기 (FDA가 더 일찍 알릴 수 있음)"
+   },
+   {
+    "value": "의사·회사",
+    "label": "신청 주체 (환자 직접 신청 아님)"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: 미국 FDA 확대 접근 안내)",
+ "footer": "출처: U.S. FDA Expanded Access — Information for Patients·Physicians·How to Submit a Request\n신청 가능 여부와 치료 적합성은 담당 의료진이 판단합니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "FDA 확대 접근",
+   "동정적 사용",
+   "Form FDA 3926",
+   "FTH"
+  ],
+  "title": "미국 FDA 확대 접근(동정적 사용)이란? 신청 주체와 절차",
+  "description": "미국 FDA 확대 접근(동정적 사용) 제도의 대상 조건, 신청 주체, 절차와 비용을 FDA 안내로 정리.",
+  "alt_cover": "미국 FDA 확대 접근 제도 대표 그림: 서류 폴더를 든 의사와 환자 캐릭터가 신청 주체와 절차를 함께 확인하는 일러스트",
+  "alt_info": "FDA 확대 접근 대상 조건 그림: 중증이거나 생명을 위협하는 질환, 비교할 만한 치료법 없음, 임상시험 참여 불가, 이익이 위험을 정당화, 임상시험 진행을 방해하지 않음의 다섯 가지 판단 기준"
+ },
+ "file_ko": "FDA-확대-접근-제도",
+ "info_title": {
+  "lines": [
+   "[[FDA가 보는]]",
+   "{{다섯 가지 기준}}"
+  ]
+ },
+ "summary": "모두 맞아야 진행할 수 있어요",
+ "sections": [
+  {
+   "type": "list",
+   "title": "FDA 판단 기준",
+   "color": "sky",
+   "character": "doctor",
+   "items": [
+    {
+     "head": "질환",
+     "text": "중증이거나 생명을 위협하는 질환"
+    },
+    {
+     "head": "다른 치료법",
+     "text": "비교할 만한 치료법이 없음"
+    },
+    {
+     "head": "임상시험",
+     "text": "다른 시험으로 받을 수 없음"
+    },
+    {
+     "head": "이익과 위험",
+     "text": "기대 이익이 위험을 정당화"
+    },
+    {
+     "head": "개발 영향",
+     "text": "승인용 임상시험을 방해하지 않음"
+    }
+   ]
+  }
+ ]
+}
