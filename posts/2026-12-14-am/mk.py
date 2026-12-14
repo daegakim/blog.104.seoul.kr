@@ -13,6 +13,6 @@ s2=copy.deepcopy(base); s2["file_ko"]+="-2"; s2["info_title"]={"lines":["[[지�
 s2["meta"]["alt_info"]="FDA RMAT 지정 뒤 받는 지원 그림: 1상부터 FDA와 개발 계획 논의, 순차 심사, 대리 평가지표를 쓰는 가속 승인 논의, 조건이 맞으면 우선 심사 6개월 목표"
 s2["sections"]=[{"type":"steps","title":"개발 단계별 지원","color":"mint","character":"doctor","items":[{"title":"1상부터","sub":"FDA와 개발 계획 논의"},{"title":"순차 심사","sub":"자료를 나눠 제출"},{"title":"가속 승인","sub":"대리 평가지표 논의"},{"title":"우선 심사","sub":"조건이 맞으면 6개월 목표"}]}]
 s3=copy.deepcopy(base); s3["file_ko"]+="-3"; s3["info_title"]={"lines":["[[숫자로 본]]","{{RMAT 지정 현황}}"]}; s3["summary"]="2025년 9월 30일 기준 FDA 통계"
-s3["meta"]["alt_info"]="FDA RMAT 지정 현황 그림: 2025년 9월 30일 기준 누적 신청 388건, 지정 193건, 2025 회계연도 신청 91건, RMAT 지정 뒤 승인된 제품 14개"
+s3["meta"]["alt_info"]="FDA RMAT 지정 현황 그림: 2025년 9월 30일 기준 누적 신청 388건, 지정 193건, RMAT 지정 뒤 승인된 제품 14개"
 s3["sections"]=[{"type":"stats","title":"누적 통계","color":"lemon","character":"folder","lead":"2017 회계연도부터 합친 수","items":[{"value":"388건","label":"누적 신청","note":"연도별 합계"},{"value":"193건","label":"지정","note":"연도별 합계"},{"value":"14개","label":"승인 제품","note":"RMAT 지정 뒤"}]}]
 for i,s in enumerate([s1,s2,s3],1): json.dump(s,open(f'spec{"" if i==1 else i}.json','w'),ensure_ascii=False,indent=1)
