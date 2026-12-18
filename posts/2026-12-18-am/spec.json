@@ -1,0 +1,79 @@
+{
+ "slug": "exosome-misev2023",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "기초 · 엑소좀 품질",
+  "lines": [
+   "[[엑소좀 품질 기준]]",
+   "{{MISEV2023}}"
+  ],
+  "sub": "국제세포외소포학회 권고 정리",
+  "badges": [
+   {
+    "value": "2024년 2월",
+    "label": "권고 발표"
+   },
+   {
+    "value": "1,000명+",
+    "label": "연구자 의견 수렴"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: 국제세포외소포학회 MISEV2023 등)",
+ "footer": "출처: Welsh 외 MISEV2023(2024.2) · Witwer 외 MSC 소포 기준안(2019.4)\n치료 적합성은 담당 의료진이 판단합니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "엑소좀 품질 기준",
+   "MISEV2023",
+   "세포외소포",
+   "국제세포외소포학회",
+   "FTH"
+  ],
+  "title": "엑소좀 품질 기준은 무엇일까? 국제학회 MISEV2023 권고 정리",
+  "description": "국제세포외소포학회 MISEV2023이 정한 원료 세포·분리·특성 분석 보고 기준.",
+  "alt_cover": "엑소좀 품질 기준 대표 그림: 의사와 연구 자료 캐릭터가 국제세포외소포학회 MISEV2023 권고와 1,000명 넘는 연구자 의견 수렴을 소개하는 일러스트",
+  "alt_info": "MISEV2023 엑소좀 품질 기준 한눈에 보기 그림: 2024년 2월 발표, 2014년과 2018년 판에 이은 세 번째 판, 1,000명 넘는 연구자 의견 수렴"
+ },
+ "file_ko": "엑소좀-품질기준-MISEV",
+ "info_title": {
+  "lines": [
+   "[[MISEV2023]]",
+   "{{한눈에 보기}}"
+  ]
+ },
+ "summary": "세포외소포 연구의 최소 보고 기준이에요",
+ "sections": [
+  {
+   "type": "stats",
+   "title": "핵심 숫자",
+   "color": "sky",
+   "character": "folder",
+   "lead": "세 번째로 고친 국제 권고",
+   "items": [
+    {
+     "value": "2024년 2월",
+     "label": "MISEV2023 발표",
+     "note": "J Extracell Vesicles"
+    },
+    {
+     "value": "3번째 판",
+     "label": "2014·2018 다음",
+     "note": "앞선 판도 대부분 유효"
+    },
+    {
+     "value": "1,000명+",
+     "label": "연구자 의견",
+     "note": "전문 작업반과 함께"
+    }
+   ]
+  }
+ ]
+}
