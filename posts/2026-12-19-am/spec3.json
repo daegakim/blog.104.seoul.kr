@@ -1,0 +1,79 @@
+{
+ "slug": "fact-jacie",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "기초 · 기관 인증",
+  "lines": [
+   "[[세포치료 기관 인증]]",
+   "{{FACT · JACIE}}"
+  ],
+  "sub": "국제 인증 기준과 확인 방법",
+  "badges": [
+   {
+    "value": "3년",
+    "label": "FACT 인증 유효"
+   },
+   {
+    "value": "9판",
+    "label": "2025년 10월 개정"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: FACT 공식 안내, EBMT 발표 등)",
+ "footer": "출처: FACT 자주 묻는 질문·표준 안내 · EBMT 발표(2025.11) · Snowden 외(2017)\n치료 적합성은 담당 의료진이 판단합니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "세포치료 기관 인증",
+   "FACT",
+   "JACIE",
+   "FACT-JACIE 국제 기준",
+   "FTH"
+  ],
+  "title": "세포치료 기관 인증 FACT·JACIE란? 국제 기준과 확인 방법",
+  "description": "세포치료 국제 인증 FACT·JACIE의 기준 분야, 인증 절차, 2025년 개정, 확인 방법 정리.",
+  "alt_cover": "세포치료 기관 인증 대표 그림: 의사와 자료 캐릭터가 FACT·JACIE 국제 인증, FACT 인증 유효 기간 3년과 2025년 10월 9판 개정을 소개하는 일러스트",
+  "alt_info": "FACT 인증 절차 네 단계 그림: 자격 신청서 제출, 실사 전 서류 제출, 현장 실사, 지적 사항이 있으면 기관이 보완"
+ },
+ "file_ko": "세포치료-기관인증-FACT-JACIE-3",
+ "info_title": {
+  "lines": [
+   "[[인증 절차]]",
+   "{{네 단계}}"
+  ]
+ },
+ "summary": "서류와 현장 실사로 확인해요",
+ "sections": [
+  {
+   "type": "steps",
+   "title": "FACT 인증 받는 순서",
+   "color": "lemon",
+   "character": "folder",
+   "items": [
+    {
+     "title": "자격 신청서",
+     "sub": "적용 기준 확인 뒤 제출"
+    },
+    {
+     "title": "실사 전 서류",
+     "sub": "온라인으로 제출"
+    },
+    {
+     "title": "현장 실사",
+     "sub": "실사원 현장 방문"
+    },
+    {
+     "title": "지적 사항 보완",
+     "sub": "기관이 고쳐 반영"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "fact-jacie",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "기초 · 기관 인증",
+  "lines": [
+   "[[세포치료 기관 인증]]",
+   "{{FACT · JACIE}}"
+  ],
+  "sub": "국제 인증 기준과 확인 방법",
+  "badges": [
+   {
+    "value": "3년",
+    "label": "FACT 인증 유효"
+   },
+   {
+    "value": "9판",
+    "label": "2025년 10월 개정"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: FACT 공식 안내, EBMT 발표 등)",
+ "footer": "출처: FACT 자주 묻는 질문·표준 안내 · EBMT 발표(2025.11) · Snowden 외(2017)\n치료 적합성은 담당 의료진이 판단합니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "세포치료 기관 인증",
+   "FACT",
+   "JACIE",
+   "FACT-JACIE 국제 기준",
+   "FTH"
+  ],
+  "title": "세포치료 기관 인증 FACT·JACIE란? 국제 기준과 확인 방법",
+  "description": "세포치료 국제 인증 FACT·JACIE의 기준 분야, 인증 절차, 2025년 개정, 확인 방법 정리.",
+  "alt_cover": "세포치료 기관 인증 대표 그림: 의사와 자료 캐릭터가 FACT·JACIE 국제 인증, FACT 인증 유효 기간 3년과 2025년 10월 9판 개정을 소개하는 일러스트",
+  "alt_info": "FACT·JACIE 인증 기준 세 분야 그림: 이식 기간 환자 진료와 시설, 기증자 돌봄과 세포 채취, 세포 처리·보관·전달 실험실, 기준 이행의 바탕인 품질 관리 체계"
+ },
+ "file_ko": "세포치료-기관인증-FACT-JACIE-2",
+ "info_title": {
+  "lines": [
+   "[[인증 기준]]",
+   "{{세 분야}}"
+  ]
+ },
+ "summary": "치료부터 실험실까지 살펴요",
+ "sections": [
+  {
+   "type": "list",
+   "title": "심사하는 세 분야",
+   "color": "mint",
+   "character": "doctor",
+   "items": [
+    {
+     "head": "임상 프로그램",
+     "text": "이식 기간 환자 진료와 시설"
+    },
+    {
+     "head": "채취",
+     "text": "혈액·골수 세포를 모을 때 기증자 돌봄"
+    },
+    {
+     "head": "처리",
+     "text": "세포 처리·보관·전달 실험실"
+    },
+    {
+     "head": "품질 관리",
+     "text": "기준을 지키는 바탕이 되는 체계"
+    }
+   ]
+  }
+ ]
+}
