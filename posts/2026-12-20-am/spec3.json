@@ -1,0 +1,79 @@
+{
+ "slug": "dsmb",
+ "site": "104.seoul.kr",
+ "cover": {
+  "tag": "기초 · 임상시험",
+  "lines": [
+   "[[데이터 안전성]]",
+   "{{모니터링 위원회}}"
+  ],
+  "sub": "DSMB가 임상시험에서 하는 일",
+  "badges": [
+   {
+    "value": "1998년",
+    "label": "미국 NIH 정책"
+   },
+   {
+    "value": "2024년",
+    "label": "FDA 지침 개정안"
+   }
+  ],
+  "characters": [
+   "doctor",
+   "folder",
+   "patient"
+  ]
+ },
+ "source_line": "(출처: 미국 FDA·NIH, 유럽 EMA 공개 지침)",
+ "footer": "출처: FDA 지침 개정안(2024.2) · EMA 지침(2005, 2006 시행) · NIH 정책(1998)\n치료 적합성은 담당 의료진이 판단합니다. 그림: FTH 자체 제작 일러스트",
+ "meta": {
+  "creator": "FTH 에프티에이치 (104.seoul.kr)",
+  "rights": "© 2026 FTH 에프티에이치. 자체 제작 일러스트",
+  "source": "https://104.seoul.kr/kr/",
+  "keywords": [
+   "데이터 안전성 모니터링 위원회",
+   "DSMB",
+   "DMC",
+   "세포치료 임상시험",
+   "FTH"
+  ],
+  "title": "데이터 안전성 모니터링 위원회(DSMB)란? 세포치료 임상시험 속 역할",
+  "description": "임상시험 데이터 안전성 모니터링 위원회(DSMB)의 역할, 구성, 필요한 경우, 확인 방법 정리.",
+  "alt_cover": "데이터 안전성 모니터링 위원회 대표 그림: 의사와 자료 캐릭터가 DSMB를 소개하고, 1998년 미국 NIH 정책과 2024년 FDA 지침 개정안을 표시한 일러스트",
+  "alt_info": "DSMB를 두는 경우 그림: 생명을 위협하는 질환, 장기간 시험, 어린이 등 취약한 참가자, 중간 분석이나 설계 변경이 계획된 시험"
+ },
+ "file_ko": "데이터안전성모니터링위원회-DSMB-3",
+ "info_title": {
+  "lines": [
+   "[[언제 두나요]]",
+   "{{네 가지 경우}}"
+  ]
+ },
+ "summary": "모든 시험에 두는 것은 아니에요",
+ "sections": [
+  {
+   "type": "steps",
+   "title": "DSMB를 두는 경우",
+   "color": "lemon",
+   "character": "folder",
+   "items": [
+    {
+     "title": "중한 질환",
+     "sub": "생명을 위협하는 질환"
+    },
+    {
+     "title": "긴 시험",
+     "sub": "오래 추적하는 시험"
+    },
+    {
+     "title": "취약한 참가자",
+     "sub": "어린이 등"
+    },
+    {
+     "title": "중간 분석",
+     "sub": "조기 중단·설계 변경 계획"
+    }
+   ]
+  }
+ ]
+}
