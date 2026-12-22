@@ -20,6 +20,6 @@
 - `python3 tools/style_post.py post.html styled.html <원본 사이트 도메인>`(글 끝에 '일본 의료기관 정보문의' 상자: 원본 사이트 문의하기·전화 02-517-5117·세 사이트 링크 자동 — 사용자 지정 2026-10-26, 블로거는 109·ivr 글도 넣음) → 인라인 스타일(본문 17px·줄간격 1.85·표 전체 폭·FAQ 카드·버튼) → queue.json의 content는 **styled.html**. 로컬 미리보기(560px·390px)를 Playwright로 찍어 확인.
 
 ## 전달
-- `queue.json` = {"key","title","labels","images"[그림 주소 2개],"source","content"(HTML)} → Google Drive `blogger_queue` 폴더(id 1tPm57dCxTHFdc7q5d3-SiBpi5E_YUlKw)에 create_file(contentMimeType `application/json`, disableConversionToGoogleType true, 이름 `YYYY-MM-DD-am|pm.json`).
-- Apps Script가 그림 주소가 열리는 것을 확인한 뒤 발행하고 파일을 `blogger_published`(id 1Da354_9H1W4EFGUqnkndXDm-EaXzz6MT)로 옮긴다(파일 설명에 '메일 발행 시각').
+- `queue.json` = {"key","title","labels","images"[그림 주소 2개],"source","content"(HTML)} → Google Drive `blogger_queue` 폴더(id 1mOdCf-5Vo9Ixg9t8Zw9JSKVWmR5IQbcW)에 create_file(contentMimeType `application/json`, disableConversionToGoogleType true, 이름 `YYYY-MM-DD-am|pm.json`).
+- Apps Script가 그림 주소가 열리는 것을 확인한 뒤 발행하고 파일을 `blogger_published`(id 1vZZdlXFNppygP_iVVYQcm7WTyQ4Jljvk)로 옮긴다(파일 설명에 '메일 발행 시각').
 - 다음 실행 때 `blogger_published`에서 지난 글이 옮겨졌는지(설명의 메일 발행 시각) 확인해 보고에 넣는다. queue에 3시간 넘게 남은 파일이 있으면 발행 실패로 보고.

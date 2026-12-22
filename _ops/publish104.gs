@@ -5,8 +5,8 @@
  * - POST_EMAIL_104에 새 블로그의 비밀 주소를 넣고 setup104를 한 번 실행한다(기존 setup은 다시 실행하지 않아도 됨).
  *   기존 setup()을 다시 실행하면 이 예약도 지워지므로, 그때는 setup104도 다시 실행한다.
  */
-var QUEUE_ID_104 = '1VZJFP42mKCPTjxh6bTRRpDhXJC6nfsTT';   // Drive seoul104_queue
-var DONE_ID_104 = '18lI2fptZWdA12ZiTGjsyolJOk-o_t6fj';    // Drive seoul104_published
+var QUEUE_ID_104 = '1PLHBt-LMHNtKBXO61WeCMT6jKWmosrC2';   // Drive seoul104_queue
+var DONE_ID_104 = '1UQvayLhIGZEgBkz4L-lalRnPcD-dZwU3';    // Drive seoul104_published
 var POST_EMAIL_104 = '여기에_새_블로그_메일_주소';          // 새 블로그 설정 > 이메일 > 이메일을 사용하여 게시 (비공개)
 
 function setup104() {

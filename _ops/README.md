@@ -1,7 +1,7 @@
 # 104 전용 구글 블로거 — 하루 2편 자동 발행 (사용자 지정 2026-10-29: 1편 → 2편, 오전 10:13·저녁 21:13)
 - 블로그: 대표님의 **다른 구글 아이디**에 만든 블로거(주소는 대표님이 알려 주면 여기에 적는다: `BLOG_URL = https://we-1st.blogspot.com/ → 맞춤 도메인 https://blog.104.seoul.kr/ 연결됨(2026-10-29, DNS CNAME 2개 Hostinger)`).
 - 주제: `_ops/topics.md` — 오전은 기초·제도·승인 현황, 저녁은 104.seoul.kr처럼 질환별 해외 최신 연구(단 사이트에 쓴 같은 연구는 쓰지 않음). 사이트 글 목록은 GitHub `daegakim/104`의 `_ops/published.md`·`_ops/keywords.md`로 확인(읽기만, 수정·push 금지).
-- 발행: 지금 계정(fthvht@gmail.com) Apps Script에 `_ops/publish104.gs`를 추가(새 블로그 '이메일로 게시' 주소는 대표님이 직접 넣음). Drive `seoul104_queue`(id 1VZJFP42mKCPTjxh6bTRRpDhXJC6nfsTT) → 발행 뒤 `seoul104_published`(id 18lI2fptZWdA12ZiTGjsyolJOk-o_t6fj, 파일 설명에 '메일 발행 시각').
+- 발행: 지금 계정(fthvht@gmail.com) Apps Script에 `_ops/publish104.gs`를 추가(새 블로그 '이메일로 게시' 주소는 대표님이 직접 넣음). Drive `seoul104_queue`(id 1PLHBt-LMHNtKBXO61WeCMT6jKWmosrC2) → 발행 뒤 `seoul104_published`(id 1UQvayLhIGZEgBkz4L-lalRnPcD-dZwU3, 파일 설명에 '메일 발행 시각').
 - queue에 3시간 넘게 남은 파일이 있으면 발행이 멈춘 것이므로 새 글을 만들지 않고 보고만 한다(Apps Script publish104.gs·주소·setup104 확인).
 
 ## ★ 2026-11-13 대표님 지시 — 발행 전 품질 게이트 (이 파일의 다른 규칙보다 우선)
