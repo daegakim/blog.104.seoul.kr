@@ -1,3 +1,5 @@
+> 발행 전 고칠 것(2026-12-25 확인): 암셰프리는 2026-05-20부터 보험 적용(Insurance Business 2026-05-15), 리하트는 2026년 9월부터 보험 적용(Jiji Press 2026-12-18). 본문의 "등재를 거쳐 판매하는 단계" 문장과 그림 갱신.
+
 # 2026-12-12-am 진행 상태
 - 상태: 품질 게이트 통과(GATE-RESULT.md, Google 100) — 발행 예약만 남음(Drive 저장 대기)
 - 남은 일: 이 폴더의 queue.json을 Drive seoul104_queue(id 1VZJFP42mKCPTjxh6bTRRpDhXJC6nfsTT)에 `s104-2026-12-12-am.json`(application/json, 변환 안 함)으로 저장 → 이 파일 삭제.
