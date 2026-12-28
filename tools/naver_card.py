@@ -145,7 +145,7 @@ def section(sec):
                         for i, c in zip(sec['items'], ['pink', 'mint', 'sky', 'lemon', 'lilac', 'peach']))
         out += (f'<div class="row" style="margin-bottom:18px;justify-content:center">{chhtml}<div class="bubble" style="flex:1">{esc(sec.get("lead",""))}</div></div>' if sec.get('lead') else '') + f'<div class="grid">{cells}</div>'
     elif t == 'bars':
-        mx = max(float(i['value']) for i in sec['items']) or 1
+        mx = float(sec.get('max') or 0) or max(float(i['value']) for i in sec['items']) or 1
         out += (f'<div class="row" style="margin-bottom:10px">{chhtml}<div class="bubble" style="flex:1">{esc(sec.get("lead",""))}</div></div>' if sec.get('lead') else '')
         for i, c in zip(sec['items'], ['sky', 'mint', 'pink', 'lemon', 'lilac']):
             w = max(18, float(i['value']) / mx * 100)
